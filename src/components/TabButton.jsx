@@ -1,3 +1,7 @@
-export default function TabButton({ children }) {
-  return <button className="tab-button">{children}</button>;
+export default function TabButton({ children, onClick }) {
+  return (
+    <li>
+      <button onClick={onClick}>{children}</button>
+    </li>
+  );
 }
